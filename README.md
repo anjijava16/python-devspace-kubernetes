@@ -103,6 +103,37 @@ kubectl version --client
 devspace version
 helm version
 git --version
+
+(base) welcome@jaisairams-Laptop devspace-quickstart-python % docker --version
+kubectl version --client
+devspace version
+helm version
+git --version
+Docker version 24.0.7, build afdd53b
+Client Version: v1.28.2
+Kustomize Version: v5.0.4-0.20230601165947-6ce0bf390ce3
+DevSpace version : 6.3.21
+version.BuildInfo{Version:"v3.14.0", GitCommit:"3fc9f4b2638e76f26739cd77c7017139be81d0ea", GitTreeState:"clean", GoVersion:"go1.21.6"}
+git version 2.50.1 (Apple Git-155)
+
+(base) welcome@jaisairams-Laptop devspace-quickstart-python % colima status
+INFO[0000] colima is running using macOS Virtualization.Framework 
+INFO[0000] arch: aarch64                                
+INFO[0000] runtime: docker                              
+INFO[0000] mountType: virtiofs                          
+INFO[0000] docker socket: unix:///Users/welcome/.colima/default/docker.sock 
+INFO[0000] containerd socket: unix:///Users/welcome/.colima/default/containerd.sock 
+INFO[0000] kubernetes: enabled                          
+(base) welcome@jaisairams-Laptop devspace-quickstart-python % colima version
+colima version 0.10.3
+git commit: 00f6c297e92a82c04a4ab507db0a61435650d7e8
+
+runtime: docker
+arch: aarch64
+client: v24.0.7
+server: v29.5.2
+(base) welcome@jaisairams-Laptop devspace-quickstart-python % 
+
 ```
 
 Check that the local Kubernetes cluster is available:
